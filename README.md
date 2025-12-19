@@ -16,6 +16,7 @@
 
 ## 📌 Em estudo
 - Laravel
+    - projeto de estudo - [link](https://github.com/rodrigosilvacosta/laravel-login-v1)
 - Arquitetura de software
 
 ---
